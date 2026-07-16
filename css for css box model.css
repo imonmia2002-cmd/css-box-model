@@ -1,0 +1,16 @@
+div{ 
+    background-color: black;
+    height: 200px;
+    width:200px;
+    margin: 20px 50px 20px 50px;
+    border: 10px solid red;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    border:none;
+    padding: 0;
+    background-color: blue;
+}
